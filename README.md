@@ -62,3 +62,4 @@ Set your sync root to a drive letter you will remember, and put the cache folder
 Pcloud Drive Desktop is a product of its respective vendor. Product names and trademarks belong to their owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:69a27f10ce -->
+
